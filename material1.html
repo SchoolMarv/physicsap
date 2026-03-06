@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhysicsVerse - Newton's Laws of Motion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="gradient-bg-1">
+
+  <!-- Mobile Toggle Button -->
+  <button class="mobile-toggle" aria-label="Toggle navigation">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </button>
+  <div class="sidebar-overlay"></div>
+
+  <!--Sidebar Navigation -->
+  <nav class="sidebar" aria-label="Main navigation">
+    <div class="sidebar-header">
+      <img src="logo.png" alt="PhysicsVerse Logo" class="sidebar-logo">
+      <span class="sidebar-title">PhysicsVerse</span>
+    </div>
+    <ul class="sidebar-nav">
+      <li>
+        <a href="home.html" class="nav-link">
+          <span class="nav-text">Home</span>
+        </a>
+      </li>
+      <li>
+        <a href="materials.html" class="nav-link">
+          <span class="nav-text">Materials</span>
+        </a>
+      </li>
+      <li>
+        <a href="material1.html" class="nav-link active">
+          <span class="nav-text">Newton's Laws</span>
+        </a>
+      </li>
+      <li>
+        <a href="material2.html" class="nav-link">
+          <span class="nav-text">Waves</span>
+        </a>
+      </li>
+      <li>
+        <a href="about.html" class="nav-link">
+          <span class="nav-text">About Us</span>
+        </a>
+      </li>
+      <li>
+        <a href="reference.html" class="nav-link">
+          <span class="nav-text">References</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="content">
+
+    <!-- Back Link -->
+    <a href="materials.html" class="back-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m15 18-6-6 6-6"></path>
+      </svg>
+      Back to Materials
+    </a>
+
+    <header class="page-header">
+      <h1>Force & Newton's Laws</h1>
+      <p class="subtitle">Understanding the fundamental laws of motion and force</p>
+    </header>
+
+    <!-- Section 1: First Law -->
+    <article class="topic-section">
+      <h2><span class="section-number">1</span> Newton's First Law</h2>
+      <p>
+        An object remains at rest or moves at a constant velocity unless acted upon by a net external force.
+      </p>
+
+      <h3>Key Concept: Inertia</h3>
+      <p>
+        <strong>Inertia</strong> is the resistance of an object to changes in motion, directly related to its mass.
+        Objects naturally resist being accelerated or decelerated &mdash; the more massive an object, the more 
+        inertia it has.
+      </p>
+
+      <div class="example-box">
+        <div class="example-label">Key Takeaway</div>
+        <p>
+          Without a net external force acting on it, an object will maintain its current state of motion.
+          The tendency of objects to stay in their current state is inertia.
+        </p>
+      </div>
+
+      <img src="newtonlaw1.png" alt="Illustration of inertia with a ball on a table and a person pushing it" class="topic-image">
+    </article>
+
+    <!-- Section 2: Second Law -->
+    <article class="topic-section">
+      <h2><span class="section-number">2</span> Newton's Second Law</h2>
+      <p>
+        The acceleration of an object is directly proportional to the net force acting upon it and inversely 
+        proportional to its mass. In other words: bigger force = more acceleration, bigger mass = less acceleration.
+      </p>
+
+      <h3>Unbalanced Force & Acceleration</h3>
+      <p>
+        An <strong>unbalanced force</strong> causes an object to accelerate in the same direction as the force.
+        <strong>Moving greater mass</strong> requires more force to achieve the same acceleration.
+      </p>
+
+      <h3>The Formula</h3>
+      <div class="formula">F = m &times; a</div>
+      <p>
+        Where <strong>F</strong> is force (in Newtons), <strong>m</strong> is mass (in kilograms),
+        and <strong>a</strong> is acceleration (in m/s&sup2;).
+      </p>
+
+      <div class="example-box">
+        <div class="example-label">Key Points</div>
+        <ul style="margin: 0; padding-left: 1.5em;">
+          <li>More force applied = greater acceleration</li>
+          <li>Greater mass = requires more force for same acceleration</li>
+          <li>Unbalanced forces cause acceleration in their direction</li>
+        </ul>
+      </div>
+
+      <img src="newtonlaw2.png" alt="Illustration of Newton's Second Law" class="topic-image">
+    </article>
+
+    <!-- Section 3: Third Law -->
+    <article class="topic-section">
+      <h2><span class="section-number">3</span> Newton's Third Law</h2>
+      <p>
+        For every action (force) in nature, there is an equal and opposite reaction. Forces always come in pairs,
+        and every action has a reaction.
+      </p>
+
+      <h3>The Core Principle</h3>
+      <p>
+        Whenever object A exerts a force on object B, object B simultaneously exerts a force of equal magnitude 
+        and <strong>opposite direction</strong> on object A. These paired forces always act on different objects.
+      </p>
+
+      <div class="example-box">
+        <div class="example-label">Understanding Action-Reaction Pairs</div>
+        <ul style="margin: 0; padding-left: 1.5em;">
+          <li>Action and reaction forces are equal in magnitude</li>
+          <li>They point in opposite directions</li>
+          <li>They act on different objects</li>
+          <li>Every action has a reaction</li>
+        </ul>
+      </div>
+
+      <div class="example-box">
+        <div class="example-label">Real-Life Example</div>
+        <p>
+          When you jump off a skateboard, you push the board backward (action), and the board pushes you forward 
+          (reaction). Both forces are equal but act on different objects.
+        </p>
+      </div>
+
+      <img src="newtonlaw3.png" alt="Illustration of Newton's Third Law" class="topic-image">
+    </article>
+
+    <article class="topic-section">
+      <h2><span class="section-number">4</span> Youtube videos</h2>
+      <p>
+        Here are 2 simple and fun videos that explains about all of newton's laws. <br>
+      </p>
+
+      <div class="example-box">
+          <video src="newton1.mp4" width="500" height="400" controls></video>
+          <video src="newton2.mp4" width="500" height="400" controls></video>
+      </div>
+
+    </article>
+
+    <article class="topic-section">
+      <h2><span class="section-number">5</span> Games</h2>
+      <p>
+        Here is a simple and fun game that can help you reinforce the concepts about Newton's Laws. <br>
+      </p>
+
+      <div class="example-box">
+        <div class="example-label">Link</div>
+        <p>
+          <a href="https://dashboard.blooket.com/set/69a5899d8e7de9a574a93067" target="_blank">https://dashboard.blooket.com/set/69a5899d8e7de9a574a93067</a> <br>
+        </p>
+      </div>
+    </article>
+
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
